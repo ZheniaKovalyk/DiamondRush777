@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Source+Serif+Pro:wght@400;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 40% 10%;
+    --foreground: 45 100% 95%;
+    
+    --primary: 45 100% 50%;
+    --primary-foreground: 30 40% 10%;
+    
+    --secondary: 30 50% 20%;
+    --secondary-foreground: 45 100% 95%;
+    
+    --tertiary: 45 95% 55%;
+    --tertiary-foreground: 30 40% 10%;
+    
+    --neutral: 0 0% 95%;
+    --neutral-foreground: 30 40% 15%;
+    
+    --success: 140 60% 45%;
+    --warning: 35 100% 50%;
+    
+    --gray-50: 0 0% 98%;
+    --gray-100: 0 0% 90%;
+    --gray-200: 0 0% 80%;
+    --gray-300: 0 0% 65%;
+    --gray-400: 0 0% 55%;
+    --gray-500: 0 0% 45%;
+    --gray-600: 0 0% 35%;
+    --gray-700: 0 0% 25%;
+    --gray-800: 0 0% 15%;
+    --gray-900: 0 0% 8%;
+    
+    --border: 45 60% 40%;
+    --input: 45 60% 40%;
+    --ring: 45 95% 55%;
+  }
+  
+  * {
+    @apply border-border;
+  }
+  
+  html,
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Poppins", sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
